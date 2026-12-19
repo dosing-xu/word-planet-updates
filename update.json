@@ -1,18 +1,17 @@
 {
-  "versionCode": 4,
-  "versionName": "4.0",
+  "versionCode": 5,
+  "versionName": "4.0.1",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/bobo-word-planet-v4.0.apk",
-    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/bobo-word-planet-v4.0.apk",
-    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/bobo-word-planet-v4.0.apk"
+    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/bobo-v4.0.1-test.apk",
+    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/bobo-v4.0.1-test.apk",
+    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/bobo-v4.0.1-test.apk"
   ],
-  "sha256": "ea31e82f5b790eab7f4cfc4dc747b81af859b149c5e7587b1556fa6ca4b87c27",
+  "sha256": "4efdb847c32302732c45d9de2385cf02d8452dcba15750eabff850b7691732fd",
   "size": 975943,
   "releasedAt": "2026-12-19",
   "notes": [
-    "全新沉浸式坦克远征：开着坦克在 8 个主题战场自由驾驶、瞄准开炮、躲避炮弹",
-    "每关散落单词能量晶体，开到正确单词上装填炮弹，击退词怪坦克和彩虹霸王号 Boss",
-    "坦克改装工坊上线：加农炮、重装甲、星际护盾，最高升到 Lv4 星际主战坦克",
-    "新增应用内在线升级：发现新版本、下载校验、一键安装，不用再找安装包"
+    "沉浸式单词坦克远征全面上线",
+    "新增坦克改装与星际护盾",
+    "应用内直接升级，无需重新找安装包"
   ]
 }
