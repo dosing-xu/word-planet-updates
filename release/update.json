@@ -2,11 +2,11 @@
   "versionCode": 4,
   "versionName": "4.0",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/bobo-word-planet-v4.0.apk",
-    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/bobo-word-planet-v4.0.apk",
-    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/bobo-word-planet-v4.0.apk"
+    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v4.0.apk",
+    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v4.0.apk",
+    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/release/bobo-word-planet-v4.0.apk"
   ],
-  "sha256": "6dd38c24423a62251a2be3f229fe5975d668d6cf35096fbb12762469d711c09c",
+  "sha256": "50e46d1ad3ed7fba3f12d8ae4a9de10f6b482adba388ad96a6a26f31a70e5d64",
   "size": 975943,
   "releasedAt": "2026-12-19",
   "notes": [
