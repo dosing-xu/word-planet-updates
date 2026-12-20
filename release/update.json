@@ -1,21 +1,21 @@
 {
-  "versionCode": 11,
-  "versionName": "7.0.4",
+  "versionCode": 12,
+  "versionName": "7.0.5",
   "apkUrls": [
-    "https://gitee.com/dosing/word-planet-updates/raw/master/bobo-word-planet-v7.0.4.apk",
-    "https://gcore.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.4.apk",
-    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.4.apk",
-    "https://testingcf.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.4.apk",
-    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/release/bobo-word-planet-v7.0.4.apk",
-    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.4.apk"
+    "https://gitee.com/dosing/word-planet-updates/raw/master/bobo-word-planet-v7.0.5.apk",
+    "https://gcore.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.5.apk",
+    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.5.apk",
+    "https://testingcf.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.5.apk",
+    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/release/bobo-word-planet-v7.0.5.apk",
+    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.5.apk"
   ],
-  "sha256": "c70fa8d5a627d5828268367f3b2cb3857f1faa7f2a81f057b2a2a40cbe0a4430",
-  "size": 1822220,
+  "sha256": "ac283d9c3390633ca4244521a30871c3ce8f8840f9ec6f1316e725178484083d",
+  "size": 1826316,
   "releasedAt": "2026-12-20",
   "notes": [
-    "自动检测平板系统语音服务（如 vivo 语音服务），检测到就优先使用平板自带语音识别",
-    "未检测到系统语音服务且没有配置云端语音时，点🎤会提示并引导家长去配置语音模块",
-    "家长设置显示语音服务检测结果，支持重新检测；支持硅基流动 / OpenAI / Groq 等云端语音模块",
+    "自动检测语音服务的过程直接显示在聊天屋回答区：正在检测 → 检测结果，可点重新检测",
+    "支持平板内置语音输入界面（部分 vivo / 国产平板），检测到就自动调起系统语音输入",
+    "检测到内置语音服务但未开启时会提示；未检测到时点「去配置」引导家长配置云端语音模块",
     "原有内容都在：AI 森林聊天屋、Gitee 国内更新源、单词星球、森林问路、野餐厨房、坦克远征的进度和星能全部保留"
   ]
 }
