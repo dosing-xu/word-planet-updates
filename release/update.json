@@ -1,18 +1,18 @@
 {
-  "versionCode": 5,
-  "versionName": "5.0",
+  "versionCode": 6,
+  "versionName": "6.0",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v5.0.apk",
-    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v5.0.apk",
-    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/release/bobo-word-planet-v5.0.apk"
+    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v6.0.apk",
+    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v6.0.apk",
+    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/release/bobo-word-planet-v6.0.apk"
   ],
-  "sha256": "972d451bd8a5c0b92fc94222cc1af911ae901828f065e3a0bc9e6614f4cf4329",
-  "size": 1509715,
+  "sha256": "bfa097df70a19a6e63c77e45a599f6a7911ebeebc8d343ef47323bf9830f818a",
+  "size": 1773068,
   "releasedAt": "2026-12-20",
   "notes": [
-    "全新沉浸式森林英语对话：小兔子在树林里迷路了，家在森林的东边，陪她问路回家",
-    "向小狐狸、猫头鹰、小松鼠和小鹿问路，每句都有英文配音、中文提示和可爱互动",
-    "认识 East 东边和指南针：选对回答、走过小桥，送回红顶小屋见兔妈妈，拿星能奖励",
-    "应用内一键在线升级到 v5.0，原来的单词、坦克改装和学习进度都会保留"
+    "全新沉浸式森林野餐厨房：听小松鼠、小鹿、小狐狸、猫头鹰和兔妈妈用英语点单，亲手做五桌野餐大餐",
+    "9 种食材随心选：面包、鸡蛋、牛奶、苹果、香蕉、胡萝卜、奶酪、草莓、生菜，点一下还会读英文单词",
+    "按小票把食材放进盘子，拌一拌、摇一摇，端上桌听动物朋友用英语夸你，完美出餐还有星能小费",
+    "五桌全部上菜后开野餐派对，拿星星和星能；应用内一键在线升级到 v6.0，原有学习进度都会保留"
   ]
 }
