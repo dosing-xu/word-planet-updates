@@ -1,0 +1,21 @@
+{
+  "versionCode": 10,
+  "versionName": "7.0.3",
+  "apkUrls": [
+    "https://gitee.com/dosing/word-planet-updates/raw/master/bobo-word-planet-v7.0.3.apk",
+    "https://gcore.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.3.apk",
+    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.3.apk",
+    "https://testingcf.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.3.apk",
+    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/release/bobo-word-planet-v7.0.3.apk",
+    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.3.apk"
+  ],
+  "sha256": "0f988717f3f6212e1e2b1669942e9532283b6febf2e2a563008bbf34e000cdad",
+  "size": 1822220,
+  "releasedAt": "2026-12-20",
+  "notes": [
+    "修复语音识别：补充安卓 11+ 的语音服务声明，能正确找到平板自带的语音识别服务",
+    "新增云端语音转文字兜底：平板没有自带语音服务时，可在家长设置 → 语音识别里选择服务，录音后自动转成英文",
+    "语音对话更顺手：录音中再点一下按钮即可结束并识别，识别后直接发送给小动物",
+    "原有内容都在：AI 森林聊天屋、Gitee 国内更新源、单词星球、森林问路、野餐厨房、坦克远征的进度和星能全部保留"
+  ]
+}
