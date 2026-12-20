@@ -1,19 +1,20 @@
 {
-  "versionCode": 7,
-  "versionName": "7.0",
+  "versionCode": 8,
+  "versionName": "7.0.1",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.apk",
-    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.apk",
-    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/release/bobo-word-planet-v7.0.apk"
+    "https://gcore.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.1.apk",
+    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.1.apk",
+    "https://testingcf.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.1.apk",
+    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.1.apk",
+    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/release/bobo-word-planet-v7.0.1.apk"
   ],
-  "sha256": "c71f7c787bff4aaaa6b1b02d78b30ceb80a659be15911471ed88a38969b594b3",
+  "sha256": "28bcd1a3d82047da9142b3e76f37d1da448c10842c9a439430af2839131e4b65",
   "size": 1814028,
   "releasedAt": "2026-12-20",
   "notes": [
-    "全新「AI 森林聊天屋」：和小狐狸、猫头鹰用英语自由聊天，点句子卡、自己打字或按 🎤 开口说都行，小动物还会把回复用英语读给你听",
-    "3 个聊天任务：认识小狐狸、野餐邀请、森林小导游；首次完成得 4 星能，自己开口说英语还能拿满 3 颗星",
-    "家长在右上角「家长设置」里填写 DeepSeek、火山方舟·豆包、通义千问或自建中转的接口地址、模型和 API Key，可一键测试连接；没填 Key 或断网会自动切换离线小剧场，照样能玩",
-    "应用内在线升级到 v7.0，原有单词星球、森林问路、野餐厨房的进度和星能全部保留"
-  ],
-  "manifestVersion": 2
+    "修复部分网络下「检查更新」检测不到新版本：多条更新源并行检查，并新增每个版本专用小清单，不再被某个 CDN 缓存旧清单卡住",
+    "AI 森林聊天屋：和小狐狸、猫头鹰用英语自由聊天，点句子卡、自己打字或按 🎤 开口说都行，3 个聊天任务",
+    "家长在「家长设置」里填 DeepSeek / 火山方舟·豆包 / 通义千问 / 自定义中转的接口和 Key 即可真 AI 对话；没填 Key 或断网自动走离线小剧场",
+    "原有单词星球、森林问路、野餐厨房、坦克远征的进度和星能全部保留"
+  ]
 }
