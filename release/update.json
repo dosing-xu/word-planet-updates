@@ -1,18 +1,18 @@
 {
-  "versionCode": 6,
-  "versionName": "6.0",
+  "versionCode": 7,
+  "versionName": "7.0",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v6.0.apk",
-    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v6.0.apk",
-    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/release/bobo-word-planet-v6.0.apk"
+    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.apk",
+    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.apk",
+    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/release/bobo-word-planet-v7.0.apk"
   ],
-  "sha256": "bfa097df70a19a6e63c77e45a599f6a7911ebeebc8d343ef47323bf9830f818a",
-  "size": 1773068,
+  "sha256": "c71f7c787bff4aaaa6b1b02d78b30ceb80a659be15911471ed88a38969b594b3",
+  "size": 1814028,
   "releasedAt": "2026-12-20",
   "notes": [
-    "全新沉浸式森林野餐厨房：听小松鼠、小鹿、小狐狸、猫头鹰和兔妈妈用英语点单，亲手做五桌野餐大餐",
-    "9 种食材随心选：面包、鸡蛋、牛奶、苹果、香蕉、胡萝卜、奶酪、草莓、生菜，点一下还会读英文单词",
-    "按小票把食材放进盘子，拌一拌、摇一摇，端上桌听动物朋友用英语夸你，完美出餐还有星能小费",
-    "五桌全部上菜后开野餐派对，拿星星和星能；应用内一键在线升级到 v6.0，原有学习进度都会保留"
+    "全新「AI 森林聊天屋」：和小狐狸、猫头鹰用英语自由聊天，点句子卡、自己打字或按 🎤 开口说都行，小动物还会把回复用英语读给你听",
+    "3 个聊天任务：认识小狐狸、野餐邀请、森林小导游；首次完成得 4 星能，自己开口说英语还能拿满 3 颗星",
+    "家长在右上角「家长设置」里填写 DeepSeek、火山方舟·豆包、通义千问或自建中转的接口地址、模型和 API Key，可一键测试连接；没填 Key 或断网会自动切换离线小剧场，照样能玩",
+    "应用内在线升级到 v7.0，原有单词星球、森林问路、野餐厨房的进度和星能全部保留"
   ]
 }
