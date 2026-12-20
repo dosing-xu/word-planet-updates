@@ -1,21 +1,21 @@
 {
-  "versionCode": 12,
-  "versionName": "7.0.5",
+  "versionCode": 15,
+  "versionName": "7.0.8",
   "apkUrls": [
-    "https://gitee.com/dosing/word-planet-updates/raw/master/bobo-word-planet-v7.0.5.apk",
-    "https://gcore.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.5.apk",
-    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.5.apk",
-    "https://testingcf.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.5.apk",
-    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/release/bobo-word-planet-v7.0.5.apk",
-    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.5.apk"
+    "https://gitee.com/dosing/word-planet-updates/raw/master/bobo-word-planet-v7.0.8.apk",
+    "https://gcore.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.8.apk",
+    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.8.apk",
+    "https://testingcf.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.8.apk",
+    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/release/bobo-word-planet-v7.0.8.apk",
+    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.8.apk"
   ],
-  "sha256": "ac283d9c3390633ca4244521a30871c3ce8f8840f9ec6f1316e725178484083d",
-  "size": 1826316,
+  "sha256": "797181deb7bf4d8622023364b51f6f1d5fa0f9746b9889029185664467224f4c",
+  "size": 60579823,
   "releasedAt": "2026-12-20",
   "notes": [
-    "自动检测语音服务的过程直接显示在聊天屋回答区：正在检测 → 检测结果，可点重新检测",
-    "支持平板内置语音输入界面（部分 vivo / 国产平板），检测到就自动调起系统语音输入",
-    "检测到内置语音服务但未开启时会提示；未检测到时点「去配置」引导家长配置云端语音模块",
-    "原有内容都在：AI 森林聊天屋、Gitee 国内更新源、单词星球、森林问路、野餐厨房、坦克远征的进度和星能全部保留"
+    "APK 内置 Vosk 离线英语语音：不联网、不配 Key、不依赖平板自带语音服务，打开就能按🎤说英语",
+    "首页启动检测直接显示「语音模块可用：内置离线语音」，家长设置同步显示内置模块状态",
+    "三层语音引擎智能切换：系统语音优先，不可用或断网自动回退内置离线语音，云端语音仍可备用",
+    "安装包约 58MB（内置离线语音模型和原生库）；AI 配置全局入口、全部离线玩法与进度保留"
   ]
 }
