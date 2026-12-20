@@ -1,20 +1,20 @@
 {
-  "versionCode": 8,
-  "versionName": "7.0.1",
+  "versionCode": 9,
+  "versionName": "7.0.2",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.1.apk",
-    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.1.apk",
-    "https://testingcf.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.1.apk",
-    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.1.apk",
-    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/release/bobo-word-planet-v7.0.1.apk"
+    "https://gitee.com/dosing/word-planet-updates/raw/master/bobo-word-planet-v7.0.2.apk",
+    "https://gcore.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.2.apk",
+    "https://cdn.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.2.apk",
+    "https://testingcf.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.2.apk",
+    "https://raw.githubusercontent.com/dosing-xu/word-planet-updates/main/release/bobo-word-planet-v7.0.2.apk",
+    "https://fastly.jsdelivr.net/gh/dosing-xu/word-planet-updates@main/release/bobo-word-planet-v7.0.2.apk"
   ],
-  "sha256": "28bcd1a3d82047da9142b3e76f37d1da448c10842c9a439430af2839131e4b65",
+  "sha256": "83750e31089f16265ca33dd6f1ecf8b34db4000ff39fc0a03ad2b5353f2a60d2",
   "size": 1814028,
   "releasedAt": "2026-12-20",
   "notes": [
-    "修复部分网络下「检查更新」检测不到新版本：多条更新源并行检查，并新增每个版本专用小清单，不再被某个 CDN 缓存旧清单卡住",
-    "AI 森林聊天屋：和小狐狸、猫头鹰用英语自由聊天，点句子卡、自己打字或按 🎤 开口说都行，3 个聊天任务",
-    "家长在「家长设置」里填 DeepSeek / 火山方舟·豆包 / 通义千问 / 自定义中转的接口和 Key 即可真 AI 对话；没填 Key 或断网自动走离线小剧场",
-    "原有单词星球、森林问路、野餐厨房、坦克远征的进度和星能全部保留"
+    "新增 Gitee 国内更新源：检查更新和下载安装包优先走 Gitee，国内平板不用再绕远路",
+    "多重保险：Gitee 连不上会自动切换 GitHub 与加速节点，下载后仍会校验安装包",
+    "保留 AI 森林聊天屋、单词星球、森林问路、野餐厨房、坦克远征等全部玩法和进度"
   ]
 }
